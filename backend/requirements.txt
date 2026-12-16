@@ -1,0 +1,29 @@
+
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy[asyncio]
+asyncpg
+alembic
+
+# Configuration and validation
+pydantic
+pydantic-settings
+python-dotenv
+
+# HTTP client
+httpx
+
+# MCP server SDK
+mcp
+
+#password hasing generation and validator
+pwdlib[argon2]
+PyJWT
+email-validator
+
+# Testing
+pytest
+pytest-asyncio
+aiosqlite
